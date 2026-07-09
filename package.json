@@ -1,0 +1,16 @@
+{
+  "name": "atao-trucking",
+  "version": "1.0.0",
+  "description": "ATAO Trucking - Job Application Portal",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["trucking", "job-application"],
+  "author": "ATAO Trucking",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
