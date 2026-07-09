@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATAO Trucking - Driver Application</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <h1>🚛 ATAO TRUCKING</h1>
+        <p class="tagline">Reliable. Professional. On Time.</p>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#apply">Apply Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h2>Join Our Team of Professional Drivers</h2>
+      <p>ATAO Trucking is hiring experienced CDL drivers. Competitive pay, great benefits, and respect on every mile.</p>
+      <a href="#apply" class="btn btn-primary">Apply Today</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2>Why Drive for ATAO?</h2>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <span class="icon">💰</span>
+          <h3>Competitive Pay</h3>
+          <p>Top industry rates with weekly pay and performance bonuses.</p>
+        </div>
+        <div class="benefit-card">
+          <span class="icon">🏥</span>
+          <h3>Full Benefits</h3>
+          <p>Health, dental, vision insurance and 401(k) matching.</p>
+        </div>
+        <div class="benefit-card">
+          <span class="icon">🏠</span>
+          <h3>Home Time</h3>
+          <p>Consistent schedules so you can spend time with family.</p>
+        </div>
+        <div class="benefit-card">
+          <span class="icon">🚛</span>
+          <h3>New Equipment</h3>
+          <p>Late-model trucks with the latest safety technology.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Application Form -->
+  <section id="apply" class="apply-section">
+    <div class="container">
+      <h2>Driver Application Form</h2>
+      <p class="form-intro">Fill out the form below to start your journey with ATAO Trucking.</p>
+
+      <form id="applicationForm" class="application-form">
+        <!-- Personal Information -->
+        <fieldset>
+          <legend>Personal Information</legend>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="firstName">First Name *</label>
+              <input type="text" id="firstName" name="firstName" required>
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name *</label>
+              <input type="text" id="lastName" name="lastName" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div class="form-group">
+              <label for="address">Street Address</label>
+              <input type="text" id="address" name="address">
+            </div>
+            <div class="form-group">
+              <label for="city">City</label>
+              <input type="text" id="city" name="city">
+            </div>
+            <div class="form-group">
+              <label for="state">State</label>
+              <input type="text" id="state" name="state">
+            </div>
+            <div class="form-group">
+              <label for="zip">ZIP Code</label>
+              <input type="text" id="zip" name="zip">
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- CDL & Driving Info -->
+        <fieldset>
+          <legend>CDL & Driving Information</legend>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="cdlNumber">CDL Number *</label>
+              <input type="text" id="cdlNumber" name="cdlNumber" required>
+            </div>
+            <div class="form-group">
+              <label for="cdlState">CDL State *</label>
+              <input type="text" id="cdlState" name="cdlState" required>
+            </div>
+            <div class="form-group">
+              <label for="cdlClass">CDL Class *</label>
+              <select id="cdlClass" name="cdlClass" required>
+                <option value="">Select...</option>
+                <option value="A">Class A</option>
+                <option value="B">Class B</option>
+                <option value="C">Class C</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="cdlExpiration">CDL Expiration Date *</label>
+              <input type="date" id="cdlExpiration" name="cdlExpiration" required>
+            </div>
+            <div class="form-group">
+              <label for="yearsExperience">Years of CDL Experience *</label>
+              <input type="number" id="yearsExperience" name="yearsExperience" min="0" required>
+            </div>
+            <div class="form-group">
+              <label for="endorsements">Endorsements</label>
+              <input type="text" id="endorsements" name="endorsements" placeholder="e.g., Hazmat, Tanker, Doubles">
+            </div>
+            <div class="form-group full-width">
+              <label for="accidents">Any accidents or violations in the last 3 years?</label>
+              <textarea id="accidents" name="accidents" rows="3" placeholder="Describe any incidents or write 'None'"></textarea>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Employment History -->
+        <fieldset>
+          <legend>Most Recent Employment</legend>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="prevEmployer">Employer Name</label>
+              <input type="text" id="prevEmployer" name="prevEmployer">
+            </div>
+            <div class="form-group">
+              <label for="prevPosition">Position</label>
+              <input type="text" id="prevPosition" name="prevPosition">
+            </div>
+            <div class="form-group">
+              <label for="prevStartDate">Start Date</label>
+              <input type="date" id="prevStartDate" name="prevStartDate">
+            </div>
+            <div class="form-group">
+              <label for="prevEndDate">End Date</label>
+              <input type="date" id="prevEndDate" name="prevEndDate">
+            </div>
+            <div class="form-group full-width">
+              <label for="prevReason">Reason for Leaving</label>
+              <input type="text" id="prevReason" name="prevReason">
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Certifications & Availability -->
+        <fieldset>
+          <legend>Certifications & Availability</legend>
+          <div class="form-grid">
+            <div class="form-group full-width">
+              <label for="certifications">Additional Certifications</label>
+              <input type="text" id="certifications" name="certifications" placeholder="e.g., DOT Medical Card, TWIC, Forklift">
+            </div>
+            <div class="form-group">
+              <label for="availableDate">Earliest Available Start Date *</label>
+              <input type="date" id="availableDate" name="availableDate" required>
+            </div>
+            <div class="form-group">
+              <label for="preferredRoutes">Preferred Route Type</label>
+              <select id="preferredRoutes" name="preferredRoutes">
+                <option value="">Select...</option>
+                <option value="local">Local</option>
+                <option value="regional">Regional</option>
+                <option value="otr">Over-The-Road (OTR)</option>
+                <option value="any">No Preference</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- References -->
+        <fieldset>
+          <legend>Professional Reference</legend>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="refName">Reference Name</label>
+              <input type="text" id="refName" name="refName">
+            </div>
+            <div class="form-group">
+              <label for="refRelationship">Relationship</label>
+              <input type="text" id="refRelationship" name="refRelationship">
+            </div>
+            <div class="form-group">
+              <label for="refPhone">Reference Phone</label>
+              <input type="tel" id="refPhone" name="refPhone">
+            </div>
+            <div class="form-group">
+              <label for="refEmail">Reference Email</label>
+              <input type="email" id="refEmail" name="refEmail">
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Submit -->
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary btn-large">Submit Application</button>
+        </div>
+      </form>
+
+      <!-- Success Message -->
+      <div id="successMessage" class="success-message" style="display:none;">
+        <span class="icon">✅</span>
+        <h3>Application Submitted!</h3>
+        <p>Thank you for applying to ATAO Trucking. We'll review your application and contact you soon.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 ATAO Trucking. All rights reserved.</p>
+      <p>Contact: <a href="mailto:hiring@ataotrucking.com">hiring@ataotrucking.com</a></p>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
