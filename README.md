@@ -32,21 +32,32 @@ The site will be available at **http://localhost:3000**
 
 Visit `http://localhost:3000/api/applications` to see all submitted applications as JSON.
 
-## Deploy to Azure
+## Deploy to Azure VM
 
-### Option 1: Azure App Service
+### One-Command Deploy
 
-1. Install the [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli)
-2. Login: `az login`
-3. Create and deploy:
+SSH into your Azure VM and run:
 
 ```bash
-az webapp up --name atao-trucking --runtime "NODE:18-lts"
+git clone https://github.com/Teeman1059/valaxy-techno.git
+cd valaxy-techno
+git checkout teeman1059-atao-trucking-website
+chmod +x deploy.sh
+./deploy.sh
 ```
 
-### Option 2: Azure Static Web Apps (with Azure Functions for backend)
+The script will automatically:
+1. Install Node.js, PM2, and Nginx
+2. Configure Nginx as a reverse proxy (port 80 → 3000)
+3. Start the app with PM2 (auto-restarts on crash/reboot)
 
-For a serverless approach, you can split the static files and API into Azure Static Web Apps with an API folder.
+### Azure NSG: Open Port 80
+
+In the Azure Portal:
+1. Go to **Sec-1 → Networking → Inbound port rules**
+2. Add rule: **Port 80**, Protocol TCP, Action Allow
+
+Your site will be live at `http://<VM-public-IP>`
 
 ## Project Structure
 
